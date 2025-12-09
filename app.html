@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="design.css" />
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary firstNan">
+            <div class="container-fluid">
+                <a class="navbar-brand col-6" href="#">MiniStore.</a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse"
+                    id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-success"
+                                href="#">Home</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">SERVICES</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">PRODUCTS</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">WATCHES</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">SALE</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">BLOG</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a
+                                class="nav-link dropdown-toggle"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown">PAGES</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item"
+                                        href="#">PRODUCTS</a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">WATCHES</a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">BLOG</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-3">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            fill="currentColor"
+                            class="bi bi-search">
+                            <path
+                                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85z" />
+                            <path
+                                d="M12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                        </svg>
+
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            fill="currentColor"
+                            class="bi bi-person-fill">
+                            <path
+                                d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                        </svg>
+
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            fill="currentColor"
+                            class="bi bi-cart3">
+                            <path
+                                d="M0 1.5A.5.5 0 0 1 .5 1H2l.89 2H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401L4.415 11H13a.5.5 0 0 1 0 1H4L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5" />
+                            <path
+                                d="M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+
+        <div id="carouselExample" class="carousel slide"
+            data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="container">
+                        <div class="row vh-100 align-items-center">
+                            <div
+                                class="col-lg-6 col-md-6 col-12 order-2 order-md-1">
+                                <div class="p-3">
+                                    <h1 class="fw-bold mb-3 display-4">
+                                        YOUR PRODUCTS ARE GREAT.
+                                    </h1>
+
+                                    <button type="button"
+                                        class="btn btn-dark px-4 py-2">
+                                        SHOP PRODUCTS
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div
+                                class="col-lg-6 col-md-6 col-12 order-1 order-md-2">
+                                <img
+                                    src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/banner-image.png"
+                                    class="img-fluid d-block mx-auto"
+                                    alt="Banner Image" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="row vh-100 align-items-center">
+                            <div
+                                class="col-lg-6 col-md-6 col-12 order-2 order-md-1">
+                                <div class="p-3">
+                                    <h1 class="fw-bold mb-3 display-4">
+                                        YOUR PRODUCTS ARE GREAT.
+                                    </h1>
+                                    <button type="button"
+                                        class="btn btn-dark px-4 py-2">
+                                        SHOP PRODUCTS
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div
+                                class="col-lg-6 col-md-6 col-12 order-1 order-md-2">
+                                <img
+                                    src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/banner-image.png"
+                                    class="img-fluid d-block mx-auto"
+                                    alt="Banner Image" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExample"
+                data-bs-slide="prev">
+                <span
+                    class="carousel-control-prev-icon bg-dark rounded-circle p-3"
+                    aria-hidden="true"
+                    style="background-size: 50%"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExample"
+                data-bs-slide="next">
+                <span
+                    class="carousel-control-next-icon bg-dark rounded-circle p-3"
+                    aria-hidden="true"
+                    style="background-size: 50%"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+ 
+
+
+
+
+       
+ <div class="container py-5">
+  <div class="row g-5">
+    
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="d-flex">
+        <div class=" text-info">
+          <i class="bi bi-file-medical"></i>
+        </div>
+        <div class=" ms-3">
+          <h6 class="text-uppercase " style="letter-spacing: 1px;">FREE DELIVERY</h6>
+          <p class=" small ">
+            Consectetur adipi elit lorem ipsum dolor sit amet.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="d-flex">
+        <div class=" text-info">
+          <i style="width: 32px; height: 32px;" class="bi bi-incognito"></i>
+        </div>
+        <div class=" ms-3">
+          <h6 class="text-uppercase " style="letter-spacing: 1px;">QUALITY GUARANTEE</h6>
+          <p class=" small ">
+            Dolor sit amet orem ipsum mcons ectetur adipi elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="d-flex">
+        <div class=" text-info">
+        <i class="bi bi-cursor-fill"></i>
+        </div>
+        <div class=" ms-3">
+          <h6 class="text-uppercase " style="letter-spacing: 1px;">DAILY OFFERS</h6>
+          <p class=" small ">
+            Amet consectetur adipi elit loreme ipsum dolor sit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="d-flex">
+        <div class=" text-info">
+       <i class="bi bi-bookmark-plus"></i>
+        </div>
+        <div class=" ms-3">
+          <h6 class="text-uppercase " style="letter-spacing: 1px;">100% SECURE PAYMENT</h6>
+          <p class=" small ">
+            Rem Lopsum dolor sit amet, consectetur adipi elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="container py-5">
+  
+ 
+  <div id="mobileCarousel" class="carousel slide" data-bs-theme="dark">
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3 class=" text-uppercase">Mobile Products</h3>
+      <a href="#" class="text-secondary text-decoration-underline fw-bold small">GO TO SHOP</a>
+    </div>
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item1.jpg" class="d-block w-100" alt="Iphone 10">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark ">IPHONE 10</span>
+              <span style="color: #7abad5;">$980</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item2.jpg" class="d-block w-100" alt="Iphone 11">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark ">IPHONE 11</span>
+              <span style="color: #7abad5;">$1100</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item3.jpg" class="d-block w-100" alt="Iphone 8">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">IPHONE 8</span>
+              <span style="color: #7abad5;">$780</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item4.jpg" class="d-block w-100" alt="Iphone 13">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">IPHONE 13</span>
+              <span style="color: #7abad5;">$1500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="carousel-item">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item1.jpg" class="d-block w-100" alt="Iphone 10">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">IPHONE 10</span>
+              <span style="color: #7abad5;">$980</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item2.jpg" class="d-block w-100" alt="Iphone 11">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">IPHONE 11</span>
+              <span style="color: #7abad5;">$1100</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item3.jpg" class="d-block w-100" alt="Iphone 8">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">IPHONE 8</span>
+              <span style="color: #7abad5;">$780</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item4.jpg" class="d-block w-100" alt="Iphone 13">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">IPHONE 13</span>
+              <span style="color: #7abad5;">$1500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="carousel-indicators position-static mt-5 justify-content-center">
+      <button type="button" data-bs-target="#mobileCarousel" data-bs-slide-to="0" class="active bg-dark rounded-circle" style="width: 10px; height: 10px; margin: 0 5px;" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#mobileCarousel" data-bs-slide-to="1" class="bg-dark rounded-circle" style="width: 10px; height: 10px; margin: 0 5px;" aria-label="Slide 2"></button>
+    </div>
+  
+  </div>
+
+
+  <div class="my-5"></div>
+
+
+  <div id="watchCarousel" class="carousel slide" data-bs-theme="dark">
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3 class="fw-normal text-uppercase">Smart Watches</h3>
+      <a href="#" class="text-secondary text-decoration-underline fw-bold small">GO TO SHOP</a>
+    </div>
+
+    <div class="carousel-inner">
+  
+      <div class="carousel-item active">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item5.jpg" class="d-block w-100" alt="Pink Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">PINK WATCH</span>
+              <span style="color: #7abad5;">$870</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item6.jpg" class="d-block w-100" alt="Heavy Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">HEAVY WATCH</span>
+              <span style="color: #7abad5;">$680</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item7.jpg" class="d-block w-100" alt="Spotted Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">SPOTTED WATCH</span>
+              <span style="color: #7abad5;">$750</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item8.jpg" class="d-block w-100" alt="Black Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">BLACK WATCH</span>
+              <span style="color: #7abad5;">$650</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="carousel-item">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item5.jpg" class="d-block w-100" alt="Pink Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">PINK WATCH</span>
+              <span style="color: #7abad5;">$870</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item6.jpg" class="d-block w-100" alt="Heavy Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">HEAVY WATCH</span>
+              <span style="color: #7abad5;">$680</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item7.jpg" class="d-block w-100" alt="Spotted Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">SPOTTED WATCH</span>
+              <span style="color: #7abad5;">$750</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="mb-3 bg-light">
+              <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/product-item8.jpg" class="d-block w-100" alt="Black Watch">
+            </div>
+            <div class="d-flex justify-content-between fw-bold">
+              <span class="text-dark fw-normal">BLACK WATCH</span>
+              <span style="color: #7abad5;">$650</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="carousel-indicators position-static mt-5 justify-content-center">
+      <button type="button" data-bs-target="#watchCarousel" data-bs-slide-to="0" class="active bg-dark rounded-circle" style="width: 10px; height: 10px; margin: 0 5px;" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#watchCarousel" data-bs-slide-to="1" class="bg-dark rounded-circle" style="width: 10px; height: 10px; margin: 0 5px;" aria-label="Slide 2"></button>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<section style="background-color: #f1f3f5; overflow: hidden;">
+  <div class="container">
+    <div class="row align-items-center" style="min-height: 500px;">
+      <div class="col-md-6 py-5">
+        <h5 class="text-uppercase text-muted mb-3 fw-normal">10% off</h5>
+        <h1 class="display-3 fw-light text-uppercase mb-4">New Year <br> Sale</h1>
+        <button class="btn btn-dark rounded-0 px-5 py-3 text-uppercase small" style="letter-spacing: 1px;">Shop Sale</button>
+      </div>
+      <div class="col-md-6">
+        <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/single-image1.png" class="img-fluid w-100" alt="New Year Sale">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container py-5 mt-4">
+  <div class="d-flex justify-content-between align-items-end mb-4">
+    <h3 class="fw-normal text-uppercase mb-0">Latest Posts</h3>
+    <a href="#" class="text-secondary text-decoration-underline fw-bold small text-uppercase">Read Blog</a>
+  </div>
+
+  <div class="row g-4">
+    
+    <div class="col-12 col-md-4">
+      <div class="mb-3">
+        <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/post-image1.jpg" class="img-fluid w-100" alt="Blog 1" style="height: 250px; ;">
+      </div>
+      <div class="text-muted small text-uppercase mb-1" style="font-size: 0.75rem;">Feb 22, 2023 - Gadgets</div>
+      <h5 class="fw-normal text-uppercase">Get some cool gadgets in 2023</h5>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <div class="mb-3">
+        <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/post-item2.jpg" class="img-fluid w-100" alt="Blog 2" style="height: 250px; ;">
+      </div>
+      <div class="text-muted small text-uppercase mb-1" style="font-size: 0.75rem;">Feb 25, 2023 - Technology</div>
+      <h5 class="fw-normal text-uppercase">Technology Hack You Won't Get</h5>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <div class="mb-3">
+        <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/post-item3.jpg" class="img-fluid w-100" alt="Blog 3" style="height: 250px; ;">
+      </div>
+      <div class="text-muted small text-uppercase mb-1" style="font-size: 0.75rem;">Feb 22, 2023 - Camera</div>
+      <h5 class=" text-uppercase">Top 10 Small Camera In The World</h5>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<div class="container py-5">
+  <div id="testimonialCarousel" class="carousel slide carousel-dark" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      
+      <div class="carousel-item active">
+        <div class="d-flex flex-column align-items-center text-center px-5 mx-md-5">
+          <p class="fs-4 fw-light mb-4" style="color: #444; max-width: 800px;">
+            “Tempus oncu enim pellen tesque este pretium in neque, elit morbi sagittis lorem habi mattis Pellen tesque pretium feugiat vel morbi suspen dise sagittis lorem habi tasse morbi.”
+          </p>
+          <h6 class="text-uppercase fw-bold small mt-1 text-dark">
+            Emma Chamberlin
+          </h6>
+                  <div style="color: #71A3C1;">
+             <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+        
+        
+        </div>
+        </div>
+      </div>
+  <div class="carousel-item ">
+        <div class="d-flex flex-column align-items-center text-center px-5 mx-md-5">
+          <p class="fs-4 fw-light mb-4" style="color: #444; max-width: 800px;">
+            “Tempus oncu enim pellen tesque este pretium in neque, elit morbi sagittis lorem habi mattis Pellen tesque pretium feugiat vel morbi suspen dise sagittis lorem habi tasse morbi.”
+          </p>
+          <h6 class="text-uppercase fw-bold small mt-1 text-dark">
+            Emma Chamberlin
+          </h6>
+
+          <div style="color: #71A3C1;">
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+        
+        </div>
+        </div>
+      </div>
+
+  
+
+    </div> 
+    
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon opacity-25" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon opacity-25" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+
+
+
+
+<div class="bg-dark py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <div class="col-lg-6 col-12 mb-3 mb-lg-0">
+        <h2 class="text-white text-uppercase mb-2 ">Subscribe Us Now</h2>
+        <p class="text-white-50 ">
+          Get latest news, updates and deals directly mailed to your inbox.
+        </p>
+      </div>
+
+      <div class="col-lg-6 col-12">
+        <div class="input-group">
+          <input 
+            type="email" 
+            class="form-control rounded-0 border-0 px-3 py-3" 
+            placeholder="Your email address here" 
+            aria-label="Your email address here"
+          >
+          <button 
+            class="btn text-white rounded-0 px-4 fw-bold text-uppercase" 
+            type="button" 
+            style="background-color: #71A3C1; letter-spacing: 1px;"
+          >
+            Subscribe
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<section class="container py-5">
+  <div class="text-center mb-4">
+    <h3 class="text-uppercase fw-normal">Shop Our Insta</h3>
+  </div>
+  <div class="row g-2">
+    <div class="col-6 col-md">
+      <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/insta-item1.jpg" class="img-fluid w-100" alt="Insta 1" style="min-height: 200px; background-color: #eee;">
+    </div>
+    <div class="col-6 col-md">
+      <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/insta-item2.jpg" class="img-fluid w-100" alt="Insta 2" style="min-height: 200px; background-color: #eee;">
+    </div>
+    <div class="col-6 col-md">
+      <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/insta-item3.jpg" class="img-fluid w-100" alt="Insta 3" style="min-height: 200px; background-color: #eee;">
+    </div>
+    <div class="col-6 col-md">
+      <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/insta-item4.jpg" class="img-fluid w-100" alt="Insta 4" style="min-height: 200px; background-color: #eee;">
+    </div>
+    <div class="col-6 col-md">
+      <img src="TaskDayTwo_Imgs-20251205T110509Z-1-001/TaskDayTwo_Imgs/insta-item5.jpg" class="img-fluid w-100" alt="Insta 5" style="min-height: 200px; background-color: #eee;">
+    </div>
+  </div>
+</section>
+
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4">
+      
+    
+      <div class="col-12 col-md-6 col-lg-3">
+        <h3 class="fw-bold mb-3">MiniStore<span class="text-primary">.</span></h3>
+        <p class="text-muted small lh-lg mb-4">
+          Nisi, purus vitae, ultrices nunc. Sit ac sit suscipit hendrerit. Gravida massa volutpat aenean odio erat nullam fringilla.
+        </p>
+        
+        <div class="d-flex gap-4">
+          <a href="#" class="text-muted text-decoration-none hover-primary">
+            <i class="fa-brands fa-facebook-f fa-lg"></i>
+          </a>
+          <a href="#" class="text-muted text-decoration-none hover-primary">
+            <i class="fa-brands fa-instagram fa-lg"></i>
+          </a>
+          <a href="#" class="text-muted text-decoration-none hover-primary">
+            <i class="fa-brands fa-twitter fa-lg"></i>
+          </a>
+          <a href="#" class="text-muted text-decoration-none hover-primary">
+            <i class="fa-brands fa-linkedin-in fa-lg"></i>
+          </a>
+          <a href="#" class="text-muted text-decoration-none hover-primary">
+            <i class="fa-brands fa-youtube fa-lg"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <h5 class="text-uppercase mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Home</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">About</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Shop</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Blogs</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Contact</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="col-12 col-md-6 col-lg-3">
+        <h5 class="text-uppercase mb-3">Help & Info Help</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Track Your Order</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Returns Policies</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Shipping + Delivery</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Contact Us</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-muted text-uppercase small">Faqs</a></li>
+        </ul>
+      </div>
+
+   
+      <div class="col-12 col-md-6 col-lg-3">
+        <h5 class="text-uppercase mb-3">Contact Us</h5>
+        <p class="text-muted small mb-2">Do you have any queries or suggestions?</p>
+        <p class="fw-bold text-dark mb-3">yourinfo@gmail.com</p>
+        <p class="text-muted small mb-2">If you need support? Just give us a call.</p>
+        <p class="fw-bold text-dark">+55 111 222 333 44</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="border-top py-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-muted small">
+        
+        <div class="mb-2 mb-md-0">
+          We ship with: 
+          <i class="fa-brands fa-dhl fa-lg mx-1"></i> 
+          <span class="fw-bold">POST</span>
+        </div>
+        
+        <div class="mb-2 mb-md-0">
+          Payment options: 
+          <span class="fs-5 mx-1"><i class="fa-brands fa-cc-visa"></i></span>
+          <span class="fs-5 mx-1"><i class="fa-brands fa-cc-mastercard"></i></span>
+          <span class="fs-5 mx-1"><i class="fa-brands fa-cc-paypal"></i></span>
+        </div>
+        
+        <div>
+          © Copyright 2025. Design by Distribution by
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+ 
+
+
+ 
+    </body>
+</html>
